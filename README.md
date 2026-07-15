@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi, I'm Justyna or Jurslana  :hatched_chick: :mortar_board: :computer:
+Currently learning web development with the help of https://www.theodinproject.com/about </br>
+I hope, I will be able to share some intresting projects soon. 
+
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=Jurslana)](https://github.com/stats-organization/github-stats-extended)
 
 <!--
 **Jurslana/Jurslana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
